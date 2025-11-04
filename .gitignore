@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Application-specific ignores
+logs/
+tmp/
+*.log
+
+# IDE-specific files
+.vscode/
+.idea/
+*.iml
