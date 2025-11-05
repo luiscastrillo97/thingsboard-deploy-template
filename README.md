@@ -34,7 +34,7 @@ Servicios incluidos:
 ### Clonar el repositorio
 
 ```bash
-git https://github.com/luiscastrillo97/thingsboard-deploy-template.git
+git clone https://github.com/luiscastrillo97/thingsboard-deploy-template.git
 
 cd thingsboard-deploy-template
 ```
